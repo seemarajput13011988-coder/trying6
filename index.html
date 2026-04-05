@@ -1,0 +1,952 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>K&B NET SERVICE | Internet Booking</title>
+  <meta
+    name="description"
+    content="Book high-speed broadband from K&B NET SERVICE. Explore plans, enjoy bright offers, and send your booking to WhatsApp instantly."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@400;600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="grid-glow" aria-hidden="true"></div>
+    <header class="site-header">
+      <a href="#top" class="brand">
+        <span class="brand-badge">K&B</span>
+        <span>
+          <strong>K&B NET SERVICE</strong>
+          <small>Fast Internet Booking</small>
+        </span>
+      </a>
+
+      <nav class="site-nav">
+        <a href="#plans">Plans</a>
+        <a href="#summer">Data + OTT</a>
+        <a href="#why-us">Why Us</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#book">Book</a>
+      </nav>
+
+      <a class="header-cta" href="#book">Book Now</a>
+    </header>
+
+    <div class="welcome-popup" id="welcomePopup" role="dialog" aria-live="polite" aria-label="Welcome message">
+      <button class="welcome-dismiss" id="welcomeDismiss" type="button" aria-label="Close welcome pop-up">×</button>
+      <div class="sprinkle sprinkle-a" aria-hidden="true"></div>
+      <div class="sprinkle sprinkle-b" aria-hidden="true"></div>
+      <div class="sprinkle sprinkle-c" aria-hidden="true"></div>
+      <div class="welcome-content">
+        <p class="welcome-eyebrow">Hello</p>
+        <strong>Welcome to K&B NET SERVICE</strong>
+        <span>Pick a plan or tap Book—your details go straight to WhatsApp for quick follow-up.</span>
+        <div class="welcome-actions">
+          <a class="btn btn-primary" href="#plans">See plans</a>
+          <a class="btn btn-secondary" href="#book">Book now</a>
+        </div>
+      </div>
+    </div>
+
+    <main id="top">
+      <section class="hero reveal is-visible">
+        <div class="hero-copy">
+          <p class="eyebrow">Bright speed. Easy booking. Friendly support.</p>
+          <h1>Internet booking made quick for every home and office.</h1>
+          <p class="hero-text">
+            Book your broadband connection with K&B NET SERVICE for home, office,
+            shop, and daily high-speed internet needs.
+          </p>
+
+          <div class="deal-ribbon" aria-live="polite">
+            <strong>Today's featured plans</strong>
+            <span id="countdownLabel">Offer board loading...</span>
+          </div>
+
+          <div class="summer-chip" aria-label="Featured offer">
+            <span>Free installation with featured plans</span>
+          </div>
+
+          <div class="signal-band" aria-label="Network quality highlights">
+            <span>Ultra low lag</span>
+            <span>4K streaming ready</span>
+            <span>Office uptime feel</span>
+            <span>Free installation</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#plans" class="btn btn-primary">See Plans</a>
+            <a href="#book" class="btn btn-secondary">Book Connection</a>
+          </div>
+
+          <div class="hero-stats">
+            <article>
+              <strong>24/7</strong>
+              <span>Support guidance</span>
+            </article>
+            <article>
+              <strong>100+</strong>
+              <span>Happy local users</span>
+            </article>
+            <article>
+              <strong>Same Day</strong>
+              <span>Booking response</span>
+            </article>
+            <article>
+              <strong>Rs 0</strong>
+              <span>Installation charges</span>
+            </article>
+          </div>
+
+          <form class="availability-checker" id="availabilityChecker">
+          <div class="availability-checker__copy">
+              <p class="availability-label">Availability Checker</p>
+              <strong>See if fast setup feels possible in your area</strong>
+            </div>
+            <div class="availability-checker__fields">
+              <input id="availabilityArea" type="text" placeholder="Enter area or colony" aria-label="Area or colony">
+              <input id="availabilityPincode" type="text" placeholder="Enter pincode" inputmode="numeric" maxlength="6" aria-label="Pincode">
+              <button class="btn btn-primary" type="submit">Check now</button>
+            </div>
+            <p class="availability-result" id="availabilityResult" aria-live="polite">Popular areas usually get quick callback support, fast setup guidance, and free installation.</p>
+          </form>
+        </div>
+
+        <div class="hero-visual">
+          <div class="slider-card">
+            <div class="network-orbs" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <div class="network-grid" aria-hidden="true"></div>
+            <div class="signal-bursts" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <img class="hero-art" src="broadband-hero.svg" alt="Broadband booking artwork">
+            <div class="slider-track" id="sliderTrack">
+              <article class="slide active">
+                <span>Broadband Booking</span>
+                <h2>Reliable internet connection for your home, office, or shop.</h2>
+                <p>Fast activation support with simple booking and smooth connectivity.</p>
+              </article>
+              <article class="slide">
+                <span>Work From Home Ready</span>
+                <h2>Stable speed for meetings, online classes, and daily streaming.</h2>
+                <p>Perfect for families, students, professionals, and entertainment lovers.</p>
+              </article>
+              <article class="slide">
+                <span>Fast WhatsApp Booking</span>
+                <h2>Send customer details instantly and continue on WhatsApp.</h2>
+                <p>Share your address and preferred plan, and we will handle the rest.</p>
+              </article>
+            </div>
+
+            <div class="slider-dots" id="sliderDots" aria-label="Service highlights slider">
+              <button class="dot active" type="button" aria-label="Slide 1"></button>
+              <button class="dot" type="button" aria-label="Slide 2"></button>
+              <button class="dot" type="button" aria-label="Slide 3"></button>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="momentum-band reveal" aria-label="Internet service highlights">
+        <div class="momentum-card">
+          <p class="eyebrow">Connection Energy</p>
+          <h2>Built to look active, responsive, and ready the moment someone lands here.</h2>
+          <div class="momentum-metrics">
+            <article>
+              <span>Latency Feel</span>
+              <strong>Low</strong>
+            </article>
+            <article>
+              <span>Streaming Mood</span>
+              <strong>Smooth</strong>
+            </article>
+            <article>
+              <span>Response Style</span>
+              <strong>Instant</strong>
+            </article>
+          </div>
+          <div class="speed-panel speed-panel--inline">
+            <p>Live Network Feel</p>
+            <div class="speed-readout">
+              <strong id="speedValue">132</strong>
+              <span>Mbps</span>
+            </div>
+            <div class="speed-bars" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="activity-band reveal" aria-label="Live site activity">
+        <div class="activity-band__card">
+          <p class="eyebrow">Live Activity</p>
+          <div class="activity-band__content">
+            <strong><span id="liveCustomerCount">12</span> people checked plans today</strong>
+            <span>Students, families, shops, offices, and streamers are exploring current offers right now.</span>
+          </div>
+          <div class="activity-band__pulses" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="visual-showcase section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Our Service</p>
+          <h2>Strong coverage, quick setup, and dependable internet support</h2>
+        </div>
+
+        <div class="showcase-grid">
+          <article class="showcase-card">
+            <div class="showcase-art" aria-hidden="true">
+              <svg viewBox="0 0 520 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Wi-Fi router setup illustration">
+                <rect width="520" height="360" rx="28" fill="#F3F8FF"/>
+                <circle cx="418" cy="84" r="50" fill="#FFE08A"/>
+                <rect x="126" y="180" width="268" height="98" rx="22" fill="url(#routerGradient)"/>
+                <rect x="154" y="204" width="36" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.92"/>
+                <rect x="154" y="226" width="24" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.68"/>
+                <circle cx="340" cy="227" r="8" fill="#FFD34D"/>
+                <circle cx="364" cy="227" r="8" fill="#56F0DA"/>
+                <path d="M190 180V116" stroke="#173053" stroke-width="8" stroke-linecap="round"/>
+                <path d="M332 180V116" stroke="#173053" stroke-width="8" stroke-linecap="round"/>
+                <path d="M216 124C241 100 282 100 306 124" stroke="#0F7BFF" stroke-width="10" stroke-linecap="round"/>
+                <path d="M232 148C249 131 274 131 290 148" stroke="#FF7A3D" stroke-width="10" stroke-linecap="round"/>
+                <path d="M251 170C256 165 265 165 270 170" stroke="#19C5B2" stroke-width="10" stroke-linecap="round"/>
+                <rect x="208" y="278" width="20" height="34" rx="8" fill="#173053"/>
+                <rect x="292" y="278" width="20" height="34" rx="8" fill="#173053"/>
+                <defs>
+                  <linearGradient id="routerGradient" x1="126" y1="180" x2="394" y2="278" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#173053"/>
+                    <stop offset="1" stop-color="#244A80"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <div>
+              <h3>Home Router Setup</h3>
+              <p>Professional installation support for smooth browsing, streaming, and daily use.</p>
+            </div>
+          </article>
+          <article class="showcase-card">
+            <div class="showcase-art" aria-hidden="true">
+              <svg viewBox="0 0 520 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Coverage map illustration">
+                <rect width="520" height="360" rx="28" fill="#FFF7EF"/>
+                <rect x="54" y="62" width="412" height="236" rx="24" fill="#FFFFFF"/>
+                <path d="M104 118C144 88 203 86 244 120C283 153 338 153 382 119" stroke="#D5E2F9" stroke-width="18" stroke-linecap="round"/>
+                <path d="M117 198C163 160 222 162 259 198C296 233 352 233 398 194" stroke="#C3D8FF" stroke-width="18" stroke-linecap="round"/>
+                <circle cx="136" cy="118" r="20" fill="#FF7A3D"/>
+                <circle cx="260" cy="198" r="22" fill="#0F7BFF"/>
+                <circle cx="382" cy="119" r="20" fill="#19C5B2"/>
+                <path d="M136 146V228" stroke="#FF7A3D" stroke-width="5" stroke-dasharray="8 8"/>
+                <path d="M260 226V276" stroke="#0F7BFF" stroke-width="5" stroke-dasharray="8 8"/>
+                <path d="M382 147V228" stroke="#19C5B2" stroke-width="5" stroke-dasharray="8 8"/>
+                <rect x="99" y="228" width="74" height="32" rx="16" fill="#FFF0E7"/>
+                <rect x="223" y="276" width="74" height="32" rx="16" fill="#E8F1FF"/>
+                <rect x="345" y="228" width="74" height="32" rx="16" fill="#E4FFFA"/>
+              </svg>
+            </div>
+            <div>
+              <h3>Coverage and Activation</h3>
+              <p>Easy booking process with quick confirmation and service availability guidance.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="strip">
+        <div class="strip-track">
+          <div class="strip-item">Broadband Booking</div>
+          <div class="strip-item">HD Streaming</div>
+          <div class="strip-item">Online Classes</div>
+          <div class="strip-item">Office Ready</div>
+          <div class="strip-item">Gaming Friendly</div>
+          <div class="strip-item">Local Support</div>
+          <div class="strip-item">Wi-Fi Setup</div>
+          <div class="strip-item">Stable Meetings</div>
+          <div class="strip-item">30 Mbps Rs 299</div>
+          <div class="strip-item">50 Mbps Rs 2990</div>
+          <div class="strip-item">150 Mbps Rs 6588</div>
+          <div class="strip-item">OTT Included</div>
+          <div class="strip-item">Smart Homes</div>
+          <div class="strip-item">Fast Follow-up</div>
+          <div class="strip-item">Always Connected</div>
+        </div>
+      </section>
+
+      <section class="summer section reveal" id="summer">
+        <div class="section-heading">
+          <p class="eyebrow">Data + OTT Plans</p>
+          <h2>Featured data and OTT combinations with the same K&B layout</h2>
+          <p>These plans focus on speed, monthly or yearly value, and stronger entertainment bundles.</p>
+        </div>
+
+        <div class="plan-shortcuts" aria-label="Plan shortcuts">
+          <a class="btn btn-secondary" href="#monthlyOttGrid">Cheap Plans</a>
+          <a class="btn btn-secondary" href="#yearlyOttGrid">Cheap Yearly</a>
+          <a class="btn btn-primary" href="#mainPlanGrid">Premium Plans</a>
+        </div>
+
+        <div class="plan-group">
+          <div class="plan-group__head">
+            <div>
+              <p class="plan-group__eyebrow">Monthly Plans</p>
+              <h3>Monthly Data + OTT</h3>
+            </div>
+            <div class="plan-nav" aria-label="Monthly plan navigation">
+              <button class="plan-nav__btn" type="button" data-scroll-target="monthlyOttGrid" data-direction="left" aria-label="Scroll monthly plans left">&#8592;</button>
+              <button class="plan-nav__btn" type="button" data-scroll-target="monthlyOttGrid" data-direction="right" aria-label="Scroll monthly plans right">&#8594;</button>
+            </div>
+          </div>
+
+          <div class="summer-grid" id="monthlyOttGrid">
+            <article class="summer-card">
+              <div class="season-tag">Most Affordable</div>
+              <h3>Data + OTT Monthly</h3>
+              <p class="summer-speed">30 Mbps</p>
+              <p class="summer-price">&#8377;299 <span>/ monthly</span></p>
+              <div class="summer-pill-row">
+                <span>2 TB data</span>
+                <span>10 OTT</span>
+                <span>Free installation</span>
+              </div>
+              <ul>
+                <li>Good for daily home browsing and OTT viewing</li>
+                <li>Monthly plan with entertainment bundle</li>
+                <li>GST extra</li>
+              </ul>
+              <p class="validity">Monthly plan</p>
+              <button class="plan-btn" data-plan="Data + OTT Monthly - 30 Mbps - Rs 299 - 2 TB + 10 OTT">Book this plan</button>
+            </article>
+          </div>
+        </div>
+
+        <div class="plan-group">
+          <div class="plan-group__head">
+            <div>
+              <p class="plan-group__eyebrow">Yearly Plans</p>
+              <h3>Yearly Data + OTT</h3>
+            </div>
+            <div class="plan-nav" aria-label="Yearly data and OTT plan navigation">
+              <button class="plan-nav__btn" type="button" data-scroll-target="yearlyOttGrid" data-direction="left" aria-label="Scroll yearly data and OTT plans left">&#8592;</button>
+              <button class="plan-nav__btn" type="button" data-scroll-target="yearlyOttGrid" data-direction="right" aria-label="Scroll yearly data and OTT plans right">&#8594;</button>
+            </div>
+          </div>
+
+          <div class="summer-grid" id="yearlyOttGrid">
+            <article class="summer-card highlight">
+              <div class="season-tag">Yearly Value</div>
+              <h3>Data + OTT Yearly 50</h3>
+              <p class="summer-speed">50 Mbps</p>
+              <p class="summer-price">&#8377;4239 <span>/ yearly</span></p>
+              <div class="summer-pill-row">
+                <span>1 TB / month</span>
+                <span>14 OTT</span>
+                <span>Free installation</span>
+              </div>
+              <ul>
+                <li>Yearly plan with stronger OTT bundle</li>
+                <li>Balanced for homes with mixed use</li>
+                <li>GST extra</li>
+              </ul>
+              <p class="validity">Yearly plan</p>
+              <button class="plan-btn" data-plan="Data + OTT Yearly 50 - 50 Mbps - Rs 4239 - 1 TB/month + 14 OTT">Book this plan</button>
+            </article>
+
+            <article class="summer-card">
+              <div class="season-tag">Power OTT</div>
+              <h3>Data + OTT Yearly 100</h3>
+              <p class="summer-speed">100 Mbps</p>
+              <p class="summer-price">&#8377;5929 <span>/ yearly</span></p>
+              <div class="summer-pill-row">
+                <span>2 TB / month</span>
+                <span>14 OTT</span>
+                <span>Free installation</span>
+              </div>
+              <ul>
+                <li>Best for heavier entertainment and faster home usage</li>
+                <li>Good for multiple active devices</li>
+                <li>GST extra</li>
+              </ul>
+              <p class="validity">Yearly plan</p>
+              <button class="plan-btn" data-plan="Data + OTT Yearly 100 - 100 Mbps - Rs 5929 - 2 TB/month + 14 OTT">Book this plan</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="usage-guide section reveal" id="usage">
+        <div class="section-heading">
+          <p class="eyebrow">Choose Your Usage</p>
+          <h2>Tell us how you use the internet and we will point to the best-fit plan</h2>
+          <p>Tap a profile to instantly highlight a recommended plan and explain why it matches.</p>
+        </div>
+
+        <div class="usage-layout">
+          <div class="usage-selector" id="usageSelector">
+            <button class="usage-chip is-active" type="button" data-usage="student">Student</button>
+            <button class="usage-chip" type="button" data-usage="family">Family</button>
+            <button class="usage-chip" type="button" data-usage="shop">Shop</button>
+            <button class="usage-chip" type="button" data-usage="office">Office</button>
+            <button class="usage-chip" type="button" data-usage="streamer">Streamer</button>
+          </div>
+
+          <div class="usage-output">
+            <p class="usage-output__eyebrow">Recommended plan</p>
+            <h3 id="usagePlanName">Data + OTT Monthly</h3>
+            <p id="usagePlanReason">A compact pick for lighter home browsing and entertainment with bundled OTT access.</p>
+            <div class="usage-detail-grid">
+              <article>
+                <span>Speed</span>
+                <strong id="usagePlanSpeed">30 Mbps</strong>
+              </article>
+              <article>
+                <span>Price</span>
+                <strong id="usagePlanPrice">Rs 299 / monthly</strong>
+              </article>
+              <article>
+                <span>OTT</span>
+                <strong id="usagePlanOtt">10 OTT included</strong>
+              </article>
+              <article>
+                <span>Availability</span>
+                <strong id="usagePlanAvailability">Quick callback zone support</strong>
+              </article>
+              <article>
+                <span>Installation</span>
+                <strong id="usagePlanInstall">Free installation</strong>
+              </article>
+              <article>
+                <span>Best for</span>
+                <strong id="usagePlanBestFor">Students and light home use</strong>
+              </article>
+            </div>
+            <button class="btn btn-primary usage-apply" id="usageApply" type="button">Choose this plan</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="speed-lab section reveal" id="speedLab">
+        <div class="section-heading">
+          <p class="eyebrow">Speed Comparison</p>
+          <h2>Slide through speeds and see what each plan feels like in real life</h2>
+          <p>Compare browsing, gaming, meetings, and OTT comfort before you book.</p>
+        </div>
+
+        <div class="speed-lab-card">
+          <div class="speed-lab__top">
+            <div>
+              <p class="speed-lab__label">Selected speed</p>
+              <strong id="speedLabValue">30 Mbps</strong>
+            </div>
+            <div class="speed-lab__plan" id="speedLabPlan">Data + OTT Monthly</div>
+          </div>
+
+          <input class="speed-lab__range" id="speedComparisonRange" type="range" min="0" max="4" step="1" value="0" aria-label="Speed comparison slider">
+
+          <div class="speed-lab__meter">
+            <div class="speed-lab__fill" id="speedLabFill"></div>
+          </div>
+
+          <div class="speed-lab__cards">
+            <article>
+              <span>YouTube / OTT</span>
+              <strong id="speedLabStreaming">Daily OTT and regular streaming comfort</strong>
+            </article>
+            <article>
+              <span>Gaming / Ping</span>
+              <strong id="speedLabGaming">Light gaming and normal responsiveness</strong>
+            </article>
+            <article>
+              <span>Work Calls</span>
+              <strong id="speedLabCalls">Single-user calls feel stable</strong>
+            </article>
+            <article>
+              <span>Home Usage</span>
+              <strong id="speedLabHome">Best for compact home use</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="plans section reveal" id="plans">
+        <div class="section-heading">
+          <p class="eyebrow">FUP Plans</p>
+          <h2>Choose the plan that fits your speed, data limit, and yearly value</h2>
+        </div>
+
+        <div class="plan-group">
+          <div class="plan-group__head">
+            <div>
+              <p class="plan-group__eyebrow">Yearly Plans</p>
+              <h3>Yearly FUP and Offer Plans</h3>
+            </div>
+            <div class="plan-nav" aria-label="Yearly plan navigation">
+              <button class="plan-nav__btn" type="button" data-scroll-target="mainPlanGrid" data-direction="left" aria-label="Scroll yearly plans left">&#8592;</button>
+              <button class="plan-nav__btn" type="button" data-scroll-target="mainPlanGrid" data-direction="right" aria-label="Scroll yearly plans right">&#8594;</button>
+            </div>
+          </div>
+
+          <div class="plan-grid" id="mainPlanGrid">
+          <article class="plan-card mega-offer">
+            <div class="mega-badge">
+              <span>Mega</span>
+              <strong>Offer</strong>
+            </div>
+            <span class="offer-sparkle" aria-hidden="true">&#10022;</span>
+            <h3>Annual Power Deal</h3>
+            <p class="speed">100 Mbps</p>
+            <p class="price">&#8377;6799 <span>/ year</span></p>
+            <div class="plan-pill-row">
+              <span>Unlimited data</span>
+              <span>Wi‑Fi ready</span>
+              <span>OTT bundle</span>
+              <span>Free installation</span>
+            </div>
+            <p class="offer-line">12 + 3 months free</p>
+            <ul>
+              <li>Unlimited internet</li>
+              <li>Supports all devices</li>
+              <li>Best value promotional plan</li>
+            </ul>
+            <div class="ott-badges" aria-label="Included OTT apps">
+              <img src="Prime Video.png" alt="Prime Video">
+              <img src="JioHotstar.png" alt="JioHotstar">
+              <img src="Zee5.jpeg" alt="Zee5">
+              <img src="Shemaroo.png" alt="Shemaroo">
+            </div>
+            <button class="plan-btn" data-plan="Annual Power Deal - 100 Mbps - Rs 6799 - 12 + 3 months free">Book this plan</button>
+          </article>
+
+          <article class="plan-card featured">
+            <p class="plan-tag">Popular</p>
+            <h3>FUP 50</h3>
+            <p class="speed">50 Mbps</p>
+            <p class="price">&#8377;2990 <span>/ yearly</span></p>
+            <div class="plan-pill-row">
+              <span>1.5 TB / month</span>
+              <span>Yearly plan</span>
+              <span>Free installation</span>
+            </div>
+            <ul>
+              <li>Good value for daily browsing and normal home usage</li>
+              <li>Stable yearly option</li>
+              <li>GST extra</li>
+            </ul>
+            <button class="plan-btn" data-plan="FUP 50 - 50 Mbps - Rs 2990 - 1.5 TB/month">Book this plan</button>
+          </article>
+
+          <article class="plan-card">
+            <p class="plan-tag">Family</p>
+            <h3>FUP 60</h3>
+            <p class="speed">60 Mbps</p>
+            <p class="price">&#8377;4500 <span>/ yearly</span></p>
+            <div class="plan-pill-row">
+              <span>3 TB / month</span>
+              <span>Yearly plan</span>
+              <span>Free installation</span>
+            </div>
+            <ul>
+              <li>Balanced for families and mixed usage</li>
+              <li>Better data cap for heavier months</li>
+              <li>GST extra</li>
+            </ul>
+            <button class="plan-btn" data-plan="FUP 60 - 60 Mbps - Rs 4500 - 3 TB/month">Book this plan</button>
+          </article>
+
+          <article class="plan-card">
+            <p class="plan-tag">Power</p>
+            <h3>FUP 100</h3>
+            <p class="speed">100 Mbps</p>
+            <p class="price">&#8377;5868 <span>/ yearly</span></p>
+            <div class="plan-pill-row">
+              <span>3 TB / month</span>
+              <span>Yearly plan</span>
+              <span>Free installation</span>
+            </div>
+            <ul>
+              <li>Faster option for heavy households and office-like use</li>
+              <li>Better for multi-device activity</li>
+              <li>GST extra</li>
+            </ul>
+            <button class="plan-btn" data-plan="FUP 100 - 100 Mbps - Rs 5868 - 3 TB/month">Book this plan</button>
+          </article>
+
+          <article class="plan-card">
+            <p class="plan-tag">Premium</p>
+            <h3>FUP 150</h3>
+            <p class="speed">150 Mbps</p>
+            <p class="price">&#8377;6588 <span>/ yearly</span></p>
+            <div class="plan-pill-row">
+              <span>3 TB / month</span>
+              <span>Yearly plan</span>
+              <span>Free installation</span>
+            </div>
+            <ul>
+              <li>Fastest FUP option from the shared price chart</li>
+              <li>Best for bigger homes and heavier use</li>
+              <li>GST extra</li>
+            </ul>
+            <button class="plan-btn" data-plan="FUP 150 - 150 Mbps - Rs 6588 - 3 TB/month">Book this plan</button>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <section class="why-us section reveal" id="why-us">
+        <div class="section-heading">
+          <p class="eyebrow">Why K&B NET SERVICE</p>
+          <h2>Designed to feel reliable before the connection even starts</h2>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card provider-card">
+            <h3>Internet Provider</h3>
+            <p>K&B NET SERVICE helps customers book internet connection and support follow-up.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Fast response</h3>
+            <p>Your booking goes directly to WhatsApp for quick human follow-up.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Value Plans</h3>
+            <p>Flexible broadband options with speed choices and popular OTT benefits.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Easy process</h3>
+            <p>Just fill your name, mobile, address, plan, and captcha to proceed.</p>
+          </article>
+          <article class="feature-card">
+            <h3>For home and office</h3>
+            <p>Suitable for families, shops, students, and small business setups.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="coverage section reveal" id="coverage">
+        <div class="coverage-card">
+          <div>
+            <p class="eyebrow">Service Promise</p>
+            <h2>Book now and get connected with quick internet assistance.</h2>
+            <p>
+              Once you proceed, your details are sent as a prefilled message to WhatsApp number
+              <strong>9879669892</strong> for confirmation and next steps.
+            </p>
+          </div>
+          <div class="coverage-points">
+            <span>Quick lead capture</span>
+            <span>Booking support</span>
+            <span>Readable booking summary</span>
+            <span>No installation charges</span>
+            <span>Works with normal WhatsApp</span>
+            <span>Works with WhatsApp Business</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="timeline section reveal" id="timeline">
+        <div class="section-heading">
+          <p class="eyebrow">Installation Timeline</p>
+          <h2>Book, confirm, setup, and go live with a simple guided flow</h2>
+          <p>No confusion, no guessing. Each step is clear and designed to keep the customer relaxed.</p>
+        </div>
+
+        <div class="timeline-grid">
+          <article class="timeline-step">
+            <div class="timeline-icon">1</div>
+            <h3>Book</h3>
+            <p>Pick a plan, enter details, and send everything to WhatsApp in one move.</p>
+          </article>
+          <article class="timeline-step">
+            <div class="timeline-icon">2</div>
+            <h3>Confirm</h3>
+            <p>The team checks your location, validates the request, and shares the next step quickly.</p>
+          </article>
+          <article class="timeline-step">
+            <div class="timeline-icon">3</div>
+            <h3>Setup</h3>
+            <p>Router guidance, installation coordination, and ready-to-use connection support.</p>
+          </article>
+          <article class="timeline-step">
+            <div class="timeline-icon">4</div>
+            <h3>Go Live</h3>
+            <p>Start streaming, studying, working, and browsing with the plan that fits your space.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="booking section reveal" id="book">
+        <div class="section-heading">
+          <p class="eyebrow">Book Internet</p>
+          <h2>Send your internet booking on WhatsApp in one click</h2>
+        </div>
+
+        <div class="booking-layout">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-row">
+              <label for="customerName">Customer Name</label>
+              <input id="customerName" name="customerName" type="text" placeholder="Enter full name" required>
+            </div>
+
+            <div class="form-row">
+              <label for="mobileNumber">Mobile Number</label>
+              <input id="mobileNumber" name="mobileNumber" type="tel" placeholder="Enter mobile number" inputmode="numeric" maxlength="10" pattern="\\d{10}" required>
+            </div>
+
+            <div class="form-row">
+              <label for="altNumber">Alternate Number</label>
+              <input id="altNumber" name="altNumber" type="tel" placeholder="Optional alternate number" inputmode="numeric" maxlength="10" pattern="\\d{10}">
+            </div>
+
+            <div class="form-row">
+              <label for="selectedPlan">Preferred Plan</label>
+              <select id="selectedPlan" name="selectedPlan" required>
+                <option value="">Select a plan</option>
+                <option value="Data + OTT Monthly - 30 Mbps - Rs 299 - 2 TB + 10 OTT">Data + OTT Monthly - 30 Mbps - Rs 299 - 2 TB + 10 OTT</option>
+                <option value="Data + OTT Yearly 50 - 50 Mbps - Rs 4239 - 1 TB/month + 14 OTT">Data + OTT Yearly 50 - 50 Mbps - Rs 4239 - 1 TB/month + 14 OTT</option>
+                <option value="Data + OTT Yearly 100 - 100 Mbps - Rs 5929 - 2 TB/month + 14 OTT">Data + OTT Yearly 100 - 100 Mbps - Rs 5929 - 2 TB/month + 14 OTT</option>
+                <option value="FUP 50 - 50 Mbps - Rs 2990 - 1.5 TB/month">FUP 50 - 50 Mbps - Rs 2990 - 1.5 TB/month</option>
+                <option value="FUP 60 - 60 Mbps - Rs 4500 - 3 TB/month">FUP 60 - 60 Mbps - Rs 4500 - 3 TB/month</option>
+                <option value="FUP 100 - 100 Mbps - Rs 5868 - 3 TB/month">FUP 100 - 100 Mbps - Rs 5868 - 3 TB/month</option>
+                <option value="FUP 150 - 150 Mbps - Rs 6588 - 3 TB/month">FUP 150 - 150 Mbps - Rs 6588 - 3 TB/month</option>
+                <option value="Annual Power Deal - 100 Mbps - Rs 6799 - 12 + 3 months free">Annual Power Deal - 100 Mbps - Rs 6799 - 12 + 3 months free</option>
+                <option value="Need custom plan details">Need custom plan details</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="connectionType">Connection Type</label>
+              <select id="connectionType" name="connectionType" required>
+                <option value="">Choose type</option>
+                <option value="Home">Home</option>
+                <option value="Office">Office</option>
+                <option value="Shop">Shop</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="address">Installation Address</label>
+              <textarea id="address" name="address" placeholder="Enter complete address" required></textarea>
+            </div>
+
+            <div class="form-row">
+              <label for="landmark">Landmark</label>
+              <input id="landmark" name="landmark" type="text" placeholder="Nearby landmark">
+            </div>
+
+            <div class="form-row">
+              <label for="preferredTime">Preferred Callback Time</label>
+              <input id="preferredTime" name="preferredTime" type="text" placeholder="Morning / Afternoon / Evening">
+            </div>
+
+            <div class="form-row captcha-row">
+              <div>
+                <label for="captchaInput">Captcha: <span id="captchaQuestion"></span></label>
+                <input id="captchaInput" name="captchaInput" type="text" placeholder="Solve captcha" required>
+              </div>
+              <button class="refresh-captcha" id="refreshCaptcha" type="button">Refresh</button>
+            </div>
+
+            <button class="btn btn-primary form-submit" type="submit">Proceed to WhatsApp</button>
+            <p class="form-note" id="formMessage" aria-live="polite"></p>
+          </form>
+
+          <aside class="booking-side">
+            <div class="glass side-card">
+              <h3>Booking checklist</h3>
+              <ul>
+                <li data-field="customerName">Customer name</li>
+                <li data-field="mobileNumber">Mobile number</li>
+                <li data-field="address">Complete address</li>
+                <li data-field="selectedPlan">Preferred plan / custom</li>
+                <li data-field="connectionType">Connection type</li>
+                <li data-field="captchaInput">Captcha solved</li>
+                <li data-field="altNumber" data-optional="true">Alternate number (optional)</li>
+                <li data-field="preferredTime" data-optional="true">Preferred callback time (optional)</li>
+                <li data-field="landmark" data-optional="true">Landmark (optional)</li>
+              </ul>
+            </div>
+            <div class="highlight-card">
+              <p>Direct WhatsApp Number</p>
+              <a href="https://wa.me/919879669892" target="_blank" rel="noopener noreferrer">9879669892</a>
+              <span>Universal WhatsApp link supported across regular WhatsApp and WhatsApp Business with free installation and no setup charges.</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="fun-internet section reveal" aria-label="Internet fun facts and vibes">
+        <div class="section-heading">
+          <p class="eyebrow">Crazy Internet Things</p>
+          <h2>More internet energy to fill the page</h2>
+          <p>Bits of broadband trivia, speed flexes, and OTT moods to keep the scroll lively.</p>
+        </div>
+        <div class="fun-grid">
+          <article class="fun-card">
+            <h3>Speed Flex</h3>
+            <p>132 Mbps lets you download a 2 GB movie in ~2.5 minutes. Imagine doing that while on a video call—totally doable here.</p>
+          </article>
+          <article class="fun-card">
+            <h3>OTT Shuffle</h3>
+            <p>Stream a cricket match, queue a movie, and keep your smart home online at once. The featured plans are tuned for that.</p>
+          </article>
+          <article class="fun-card">
+            <h3>Lag Buster</h3>
+            <p>Under 40 ms latency feels like your clicks happen before you finish them. We push for that feeling during evening peaks.</p>
+          </article>
+          <article class="fun-card">
+            <h3>Wi‑Fi Glow</h3>
+            <p>Dual-band routers reduce crowding—like opening a VIP lane for your 4K TV so the rest of the home still flies.</p>
+          </article>
+          <article class="fun-card fun-card--accent">
+            <h3>Summer Signal</h3>
+            <p>150 Mbps yearly speed keeps video calls crisp even when the whole home is online at the same time.</p>
+          </article>
+          <article class="fun-card">
+            <h3>WhatsApp Ready</h3>
+            <p>Bookings drop right into WhatsApp so you can pin them, forward to family, and get confirmations without juggling SMS.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="testimonial section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">Customer Reviews</p>
+          <h2>An internet booking website should feel clear, bright, and trustworthy</h2>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="testimonial-avatar">R</div>
+              <div>
+                <strong>Riya M.</strong>
+                <span>Nikol • Student Home</span>
+              </div>
+            </div>
+            <div class="testimonial-stars" aria-label="5 star review">★★★★★</div>
+            <p>"Fast response and a very simple booking process for home internet connection."</p>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="testimonial-avatar">A</div>
+              <div>
+                <strong>Aman P.</strong>
+                <span>Kalol • Shop Owner</span>
+              </div>
+            </div>
+            <div class="testimonial-stars" aria-label="5 star review">★★★★★</div>
+            <p>"Plans are easy to understand and the WhatsApp booking makes follow-up very convenient."</p>
+          </article>
+          <article class="testimonial-card">
+            <div class="testimonial-head">
+              <div class="testimonial-avatar">K</div>
+              <div>
+                <strong>Krunal S.</strong>
+                <span>Chhatral • Office User</span>
+              </div>
+            </div>
+            <div class="testimonial-stars" aria-label="5 star review">★★★★★</div>
+            <p>"Clear details, attractive design, and a professional way to collect booking requests."</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="faq section reveal" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow">FAQ</p>
+          <h2>Common questions customers ask before booking</h2>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">How quickly can installation happen?</button>
+            <div class="faq-answer" hidden>Most customers receive a callback quickly after booking, and setup guidance starts as soon as location availability is confirmed.</div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">What details are needed before booking?</button>
+            <div class="faq-answer" hidden>Name, 10-digit mobile number, full address, plan preference, and the captcha answer. Alternate number and landmark are optional.</div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">Which plans are best for OTT and 4K streaming?</button>
+            <div class="faq-answer" hidden>Data + OTT Yearly 100, FUP 100, FUP 150, and the Rs 6799 yearly offer are the strongest picks for families, TVs, and heavier OTT sessions.</div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">Can I use my own router?</button>
+            <div class="faq-answer" hidden>Yes, router support can be discussed during confirmation. The team can guide you on compatibility and setup expectations.</div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">How do I contact support after booking?</button>
+            <div class="faq-answer" hidden>Your booking goes directly to WhatsApp at 9879669892 so follow-up, updates, and confirmations stay in one place.</div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <div class="mobile-cta-bar" aria-label="Quick actions">
+      <a href="tel:9879669892">Call</a>
+      <a href="https://wa.me/919879669892" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      <a href="#plans">View Plans</a>
+    </div>
+
+    <button class="ai-toggle" id="aiToggle" type="button" aria-label="Open help assistant">
+      Ask AI Help
+    </button>
+
+    <section class="ai-widget" id="aiWidget" aria-live="polite" aria-label="Customer help assistant" hidden>
+      <div class="ai-widget__header">
+        <div>
+          <strong>K&B AI Help</strong>
+          <span>Quick answers for customers</span>
+        </div>
+        <button class="ai-widget__close" id="aiClose" type="button" aria-label="Close help assistant">&times;</button>
+      </div>
+
+      <div class="ai-widget__messages" id="aiMessages">
+        <article class="ai-message ai-message--bot">
+          Hello! Ask about plans, installation, OTT, booking, or WhatsApp support.
+        </article>
+      </div>
+
+      <form class="ai-widget__form" id="aiForm">
+        <input id="aiInput" type="text" placeholder="Ask any question..." autocomplete="off">
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; 2026 K&B NET SERVICE. Fast booking support for internet connections.</p>
+      <a href="https://wa.me/919879669892" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
